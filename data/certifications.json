@@ -1,0 +1,84 @@
+{
+  "de": [
+    {
+      "file": "math-bachelor.pdf",
+      "title": "B.Sc. Mathematischer Abschluss",
+      "icon": "🎓",
+      "category": "Akademisch"
+    },
+    {
+      "file": "b2-plus.pdf",
+      "title": "telc Deutsch B2+ Beruf",
+      "icon": "🗣️",
+      "category": "Sprachen"
+    },
+    {
+      "file": "aws.pdf",
+      "title": "AWS Cloud Engineering",
+      "icon": "☁️",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "file": "ms.pdf",
+      "title": "Microsoft Enterprise Solutions",
+      "icon": "⚙️",
+      "category": "Systeme"
+    },
+    {
+      "file": "ihk.pdf",
+      "title": "IHK Fachinformatiker",
+      "icon": "💼",
+      "category": "Berufsabschluss"
+    },
+    {
+      "file": "fullstack-tech-certifications.pdf",
+      "title": "Full Stack Tech Stack Zertifikate",
+      "icon": "💻",
+      "category": "Programmierung"
+    },
+    {
+      "file": "BTA_Arbeitszeugniss.pdf",
+      "title": "Arbeitszeugnis",
+      "icon": "📄",
+      "category": "Berufserfahrung"
+    }
+  ],
+  "en": [
+    {
+      "file": "math-bachelor.pdf",
+      "title": "B.Sc. Mathematics Degree",
+      "icon": "🎓",
+      "category": "Academic"
+    },
+    {
+      "file": "aws.pdf",
+      "title": "AWS Cloud Engineering",
+      "icon": "☁️",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "file": "ms.pdf",
+      "title": "Microsoft Certified Professional",
+      "icon": "⚙️",
+      "category": "Systems"
+    },
+    {
+      "file": "ihk.pdf",
+      "title": "IHK Software Developer",
+      "icon": "💼",
+      "category": "Vocational"
+    },
+    {
+      "file": "fullstack-tech-certifications.pdf",
+      "title": "Full Stack Tech Stack",
+      "icon": "💻",
+      "category": "Software"
+    },
+    {
+      "file": "electrical-equipment-installation.pdf",
+      "title": "Electrical Equipment Installation",
+      "icon": "⚡",
+      "category": "Technical"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+services:
+  careerhub:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      - careerhub_storage:/app/storage
+      - careerhub_data:/app/data
+    restart: unless-stopped
+volumes:
+  careerhub_storage:
+  careerhub_data:

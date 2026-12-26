@@ -75,7 +75,7 @@ export default function PdfPreview({ url, title }: PdfPreviewProps) {
   const [status, setStatus] = useState<PreviewStatus>("loading");
   const [errorMessage, setErrorMessage] = useState("");
   const [pageCount, setPageCount] = useState(0);
-  const [zoom, setZoom] = useState(1.15);
+  const [zoom, setZoom] = useState(0.75);
   const [containerWidth, setContainerWidth] = useState(0);
   const [docReadyVersion, setDocReadyVersion] = useState(0);
 

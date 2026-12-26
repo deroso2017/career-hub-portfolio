@@ -689,8 +689,6 @@ export default function ProfileSection({
       {/* 2-Column Grid: About Me + Core Technologies Sidebar */}
       <div className="relative z-10 grid items-stretch gap-5 xl:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
         <section
-          onMouseMove={(e) => handleDepthMove(e, 2.5)}
-          onMouseLeave={handleDepthLeave}
           style={{
             transform:
               "perspective(1300px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg))",
@@ -728,8 +726,6 @@ export default function ProfileSection({
         </section>
 
         <aside
-          onMouseMove={(e) => handleDepthMove(e, 3)}
-          onMouseLeave={handleDepthLeave}
           style={{
             transform:
               "perspective(1300px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg))",

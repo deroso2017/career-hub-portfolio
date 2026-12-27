@@ -900,7 +900,7 @@ export default function ProfileSection({
           "shadow-[0_28px_75px_-30px_rgba(0,0,0,0.92),inset_0_1px_0_rgba(255,255,255,0.12)]",
         )}
       >
-        <div className="mb-6 flex flex-col gap-4 border-b border-white/[0.08] pb-5 lg:flex-row lg:items-center lg:justify-between">
+        <div className="mb-6 flex flex-col gap-4 border-b border-white/[0.08] pb-5 lg:justify-between">
           <h2 className="min-w-0 text-xl font-semibold tracking-[-0.025em] text-slate-50 sm:text-2xl">
             {(t.section_cv_overview ?? "").replace("🎯 ", "")}
           </h2>
